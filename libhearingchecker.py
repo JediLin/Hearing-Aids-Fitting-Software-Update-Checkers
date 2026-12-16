@@ -218,7 +218,7 @@ def downloadFile(url, saveLocation, downloadDescription):
 
             if (str(fileData.status_code)[0] != '2'):
                 print(Fore.RED + "Error downloading file" + Style.RESET_ALL + ": [" + str(fileData.status_code) + "]")
-                if (str(fileData.status_code) = '403'):
+                if (str(fileData.status_code) == '403'):
                     print("Note: You may want to use VPN services if you IP address have been blocked by software update servers.")
                 if streamRetries > 1:
                     print("Try again...")
